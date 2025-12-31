@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|c:\\users\\hhhppp\\source\\repos\\inscription\\inscription\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|solutionrelative:inscription\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|c:\\users\\hhhppp\\source\\repos\\inscription\\inscription\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|solutionrelative:inscription\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|c:\\users\\hhhppp\\source\\repos\\inscription\\inscription\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|solutionrelative:inscription\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|c:\\users\\hhhppp\\source\\repos\\inscription\\inscription\\mappers\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|solutionrelative:inscription\\mappers\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|c:\\users\\hhhppp\\source\\repos\\inscription\\inscription\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|solutionrelative:inscription\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|c:\\users\\hhhppp\\source\\repos\\inscription\\inscription\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|solutionrelative:inscription\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|c:\\users\\hhhppp\\source\\repos\\inscription\\inscription\\viewmodels\\users\\registrevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|solutionrelative:inscription\\viewmodels\\users\\registrevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|c:\\users\\hhhppp\\source\\repos\\inscription\\inscription\\repositories\\iuserrepositorycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4D9E5F-C457-4BA0-A32A-CE27A290C77C}|inscription\\inscription.csproj|solutionrelative:inscription\\repositories\\iuserrepositorycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegistreVM.cs",
+              "DocumentMoniker": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\ViewModels\\Users\\RegistreVM.cs",
+              "RelativeDocumentMoniker": "inscription\\ViewModels\\Users\\RegistreVM.cs",
+              "ToolTip": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\ViewModels\\Users\\RegistreVM.cs",
+              "RelativeToolTip": "inscription\\ViewModels\\Users\\RegistreVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:22:00.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "inscription\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "inscription\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:00:01.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\appsettings.json",
+              "RelativeDocumentMoniker": "inscription\\appsettings.json",
+              "ToolTip": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\appsettings.json",
+              "RelativeToolTip": "inscription\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T11:17:53.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Program.cs",
+              "RelativeDocumentMoniker": "inscription\\Program.cs",
+              "ToolTip": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Program.cs",
+              "RelativeToolTip": "inscription\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:34:26.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUserRepositorycs.cs",
+              "DocumentMoniker": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Repositories\\IUserRepositorycs.cs",
+              "RelativeDocumentMoniker": "inscription\\Repositories\\IUserRepositorycs.cs",
+              "ToolTip": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Repositories\\IUserRepositorycs.cs",
+              "RelativeToolTip": "inscription\\Repositories\\IUserRepositorycs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:05:46.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserMapper.cs",
+              "DocumentMoniker": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Mappers\\UserMapper.cs",
+              "RelativeDocumentMoniker": "inscription\\Mappers\\UserMapper.cs",
+              "ToolTip": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Mappers\\UserMapper.cs",
+              "RelativeToolTip": "inscription\\Mappers\\UserMapper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:36:48.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "inscription\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Controllers\\UserController.cs",
+              "RelativeToolTip": "inscription\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:20:56.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Models\\User.cs",
+              "RelativeDocumentMoniker": "inscription\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\HHHPPP\\source\\repos\\inscription\\inscription\\Models\\User.cs",
+              "RelativeToolTip": "inscription\\Models\\User.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:28:47.256Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
